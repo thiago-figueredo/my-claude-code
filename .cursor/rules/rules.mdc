@@ -1,0 +1,5 @@
+---
+alwaysApply: true
+---
+
+- Always create go files with - instead of \_, for example "foo-bar.go" instead "foo_bar.go"
